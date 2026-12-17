@@ -1,0 +1,15 @@
+# Core numerical / OR stack
+numpy
+pandas
+scipy
+matplotlib
+pulp==2.9.0
+
+# LLM inference (Qwen3-8B in 4-bit; needs an NVIDIA GPU)
+torch
+transformers>=4.51
+accelerate
+bitsandbytes
+
+# Notebook
+jupyter
