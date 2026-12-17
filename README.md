@@ -8,7 +8,7 @@ Can an LLM read an optimization problem written in plain English and return the 
 
 This was a topic-reading project for **CP 320: Operations Research for Mobility Management** (M.Tech, Indian Institute of Science, Bangalore, Aug–Dec 2026), done by Ashish Kumar Verma and U. Sriram Anush.
 
-**Slides:** [Optimization_using_LLMs_Final.pptx](presentation/Optimization_using_LLMs_Final.pptx) (20 slides)
+**Slides:** [view as PDF](presentation/Optimization_using_LLMs_Final.pdf) (opens on GitHub) · [download PowerPoint](presentation/Optimization_using_LLMs_Final.pptx)
 
 ## Summary of findings
 
@@ -88,6 +88,7 @@ notebooks/
   LLM_Optimization_Comparison_v2_executed.ipynb   the same notebook with outputs from the T4 run
   archive/LLM_Optimization_Comparison_v1.ipynb    first version
 presentation/
+  Optimization_using_LLMs_Final.pdf               final slides (PDF, viewable on GitHub)
   Optimization_using_LLMs_Final.pptx              final slides (PowerPoint)
   drafts/                                         earlier version of the slides
 docs/
